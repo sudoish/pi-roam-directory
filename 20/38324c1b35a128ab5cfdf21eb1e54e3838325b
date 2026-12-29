@@ -1,0 +1,20 @@
+README.md
+  h_8a472ace01776f 5,38,48
+categories/git-prs-and-code-review.md
+  h_8a472ace01776f 5,54
+data/plugins.json
+  h_8a472ace01776f 3404-3417
+docs/index.html
+  h_8a472ace01776f 7,209,234
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "2038324c1b35a128ab5cfdf21eb1e54e3838325b",
+  "prompts": {},
+  "humans": {
+    "h_8a472ace01776f": {
+      "author": "Thiago Pacheco <hi@sudoish.com>"
+    }
+  }
+}
